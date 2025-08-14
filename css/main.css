@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://labs.globus.org/images/carousel/facebook-image.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto !important;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 100vh;
+}
+
+.music_player {
+    width: 32%;
+    margin: 0 auto;
+    display: block;
+    text-align: center !important;
+    padding: 40px 20px;
+    background-image: url(../imgs/image\ 3.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+    border-radius: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.row i {
+    cursor: pointer;
+}
+
+.row p {
+    font-size: 17px;
+}
+
+.boy {
+    margin-bottom: 40px;
+}
+
+.tex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.tex p {
+    font-size: 18px;
+}
+
+.tex i {
+    cursor: pointer;
+}
+
+.ism {
+    font-size: 14px;
+}
+
+.red {
+    color: red;
+    cursor: pointer;
+}
+
+.line {
+    height: 5px;
+    width: 100%;
+    background-color: blue;
+    padding: 1px;
+    display: flex;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.line .musicLine {
+    width: 0%;
+    background-color: red;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.end {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.end i {
+    cursor: pointer;
+}
+
+.play {
+    font-size: 26px;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+
+}
+
+.musicplay {
+    font-size: 55px;
+}
+
+.boy img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    object-fit: cover;
+    animation: musicAnimation 8s linear infinite;
+    animation-play-state: paused ;
+}
+
+body.active .boy img {
+    animation-play-state: running !important;
+}
+
+.modal {
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    background-color: aqua;
+    color: gray;
+    top: 100px;
+    right: -210px;
+    z-index: 9999;
+    transition: all 0.3s ease-in-out;
+}
+
+.modal.active {
+    right: 20px;
+}
+
+@keyframes musicAnimation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
